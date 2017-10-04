@@ -34,6 +34,7 @@
 * Amazon Echo Senior Aid
 * ECE Robot
 * Kalona, IA interactive guidance device
+* Hearing CO_2
 
 ### What do we decide
 #### voting
