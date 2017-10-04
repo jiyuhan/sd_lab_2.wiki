@@ -1,6 +1,6 @@
 ## Lab 2
 
-* capture anddigitize high-quality audiofrom a local microphone
+* capture and digitize high-quality audio from a local microphone
 * sample rate of 48 ksps
 * each sample should be a 16 bit value
 * single channel(mono) is required for this lab
