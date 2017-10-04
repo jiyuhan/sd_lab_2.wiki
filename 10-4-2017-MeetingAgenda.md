@@ -4,7 +4,7 @@
 * sample rate of 48 ksps
 * each sample should be a 16 bit value
 * single channel(mono) is required for this lab
-* hardware and software necessary to play audio received via a network con-nection over a speaker or set of headphones
+* hardware and software necessary to play audio received via a network connection over a speaker or set of headphones
 * Identify a suitable codec (encoder-decoder) for compressing audio data for transmission
     * OPUS
     * Siren7
