@@ -17,24 +17,12 @@
 
 ### What to choose from
 <a href="https://uiowa.instructure.com/courses/66107/files/folder/Project%20Presentations">Click here</a>
-* RAGBRAI Cell Phone Charger
-* Centralized Healthcare Solutions (CHS) is a team-based care approach utilizing clinical pharmacists to address chronic conditions and prevention services (e.g., vaccinations and cancer screenings) to support primary care providers (PCPs) with comprehensive disease management and achievement of key performance measures. CHS provides PCPs and their patients with real-time access to clinical pharmacists. 
-* Camera Shutter
 * Measuring toxic, persistent PCBs in the environment and our challenge with sample storage
-* Driving Simulation
-    1.Drive anywhere
-    2. Model Pool Manager
-    3. Model Constructor
-* Interface for Materials Science Tensile Frame
-    1. Motor Controller (90V DC, Tachometer Display)
-    2. Data Acquisition/Interface (Strain gauge amp (conditioner))
-* Automated Light-Current-Voltage (LIV) Measurements using a Cryostat
-    1. CONTROL CIRCUITRY
-    2. MEASUREMENT ACQUISITION
-* Amazon Echo Senior Aid
+* **Amazon Echo Senior Aid** - can be elaborated
 * **ECE Robot**
-* Kalona, IA interactive guidance device
-* Hearing CO_2
+* **Kalona, IA interactive guidance device**
+* training for hearing
+* CO_2 recognize respiratory depression
 
 ### What do we decide
 #### voting
