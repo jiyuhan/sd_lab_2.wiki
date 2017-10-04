@@ -32,7 +32,7 @@
     1. CONTROL CIRCUITRY
     2. MEASUREMENT ACQUISITION
 * Amazon Echo Senior Aid
-* ECE Robot
+* **ECE Robot**
 * Kalona, IA interactive guidance device
 * Hearing CO_2
 
