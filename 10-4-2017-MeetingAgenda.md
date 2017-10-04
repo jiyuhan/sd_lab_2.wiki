@@ -21,7 +21,12 @@
 ### What do we decide
 #### voting
 * **Amazon Echo Senior Aid** - can be elaborated
+    * Good cause - senior
+    * Technically challenging
+    * And solves real world problems
 * **ECE Robot**
+    * cool
+    * able to @#$%^&*()
 * **Kalona, IA interactive guidance device**
 
 ### What information we need for the proposal
