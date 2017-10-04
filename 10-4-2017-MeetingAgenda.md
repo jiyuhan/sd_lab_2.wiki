@@ -16,7 +16,7 @@
 ## Senior Design Proposal
 
 ### What to choose from
-
+<a href="https://uiowa.instructure.com/courses/66107/files/folder/Project%20Presentations">Click here</a>
 * RAGBRAI Cell Phone Charger
 * Centralized Healthcare Solutions (CHS) is a team-based care approach utilizing clinical pharmacists to address chronic conditions and prevention services (e.g., vaccinations and cancer screenings) to support primary care providers (PCPs) with comprehensive disease management and achievement of key performance measures. CHS provides PCPs and their patients with real-time access to clinical pharmacists. 
 * Camera Shutter
