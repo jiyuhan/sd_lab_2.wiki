@@ -17,14 +17,12 @@
 
 ### What to choose from
 <a href="https://uiowa.instructure.com/courses/66107/files/folder/Project%20Presentations">Click here</a>
-* Measuring toxic, persistent PCBs in the environment and our challenge with sample storage
-* **Amazon Echo Senior Aid** - can be elaborated
-* **ECE Robot**
-* **Kalona, IA interactive guidance device**
-* training for hearing
-* CO_2 recognize respiratory depression
 
 ### What do we decide
 #### voting
+* **Amazon Echo Senior Aid** - can be elaborated
+* **ECE Robot**
+* **Kalona, IA interactive guidance device**
 
 ### What information we need for the proposal
+One paragraph of motivation and description for each project.
